@@ -33,3 +33,5 @@ The example login scenario currently uses credentials from `.env`; Excel-driven 
 
 ## 5. Important
 The SuiteCRM demo's live selectors and login behavior have not been verified by this starter. Inspect the page in your browser and update `pages/LoginPage.js` selectors before relying on the tests. Use only credentials you are authorized to use.
+
+# SampleProject
