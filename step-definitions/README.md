@@ -1,0 +1,1 @@
+Cucumber step definitions belong in this folder. Keep business steps here and delegate page actions to POM classes.

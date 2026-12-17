@@ -1,0 +1,1 @@
+Page Object Model classes belong in this folder. Keep selectors and page-level actions here.

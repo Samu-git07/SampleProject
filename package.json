@@ -1,0 +1,23 @@
+{
+  "name": "suitecrm-login-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SuiteCRM login automation using Playwright, Cucumber, POM and ExcelJS",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:login": "cucumber-js",
+    "test:smoke": "cucumber-js --tags @smoke"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.66.0"
+  },
+  "main": "cucumber.js",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "type": "commonjs"
+}

@@ -1,0 +1,1 @@
+Shared utilities such as Excel readers and logging helpers belong here.
