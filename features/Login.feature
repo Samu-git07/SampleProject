@@ -13,9 +13,4 @@ Feature: SuiteCRM Login
     When I log in with invalid credentials
     Then I should see an invalid login error message
 
-    @Positive 
-
-     Scenario: Login with invalid credentials
-    Given I open the SuiteCRM login page
-    When I log in with invalid credentials
-    Then I should see an invalid login error message
+ 
