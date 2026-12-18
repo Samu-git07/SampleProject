@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "name": "suitecrm-login-automation",
   "version": "1.0.0",
@@ -20,4 +21,38 @@
   },
   "keywords": [],
   "type": "commonjs"
+=======
+
+{
+  "name": "suitecrm-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright Automation Testing Framework for SuiteCRM",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Samu-git07/SampleProject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Samu-git07/SampleProject/issues"
+  },
+  "homepage": "https://github.com/Samu-git07/SampleProject#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.0",
+    "playwright": "^1.66.0",
+    "winston": "^3.19.0"
+  },
+  "dependencies": {
+    "read-excel-file": "^9.3.29"
+  },"overrides": {
+  "semver": "^7.8.6"
+}
+>>>>>>> 419d000d4b51513846eb1f77929b454d13681c84
 }

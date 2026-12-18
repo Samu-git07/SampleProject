@@ -1,6 +1,16 @@
 node_modules/
+<<<<<<< HEAD
 .env
 reports/
 screenshots/
 test-results/
 .DS_Store
+=======
+reports/
+logs/
+*.log
+playwright-report/
+test-results/
+.~lock.*
+.env
+>>>>>>> 419d000d4b51513846eb1f77929b454d13681c84
