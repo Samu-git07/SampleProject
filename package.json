@@ -1,58 +1,39 @@
-<<<<<<< HEAD
 {
-  "name": "suitecrm-login-automation",
+  "name": "suitecrm-playwright-bdd-framework",
   "version": "1.0.0",
-  "private": true,
-  "description": "SuiteCRM login automation using Playwright, Cucumber, POM and ExcelJS",
-  "scripts": {
-    "test": "cucumber-js",
-    "test:login": "cucumber-js",
-    "test:smoke": "cucumber-js --tags @smoke"
-  },
-  "devDependencies": {
-    "@cucumber/cucumber": "^12.9.0",
-    "dotenv": "^16.6.1",
-    "exceljs": "^4.4.0",
-    "playwright": "^1.66.0"
-  },
-  "main": "cucumber.js",
-  "directories": {
-    "test": "tests"
-  },
-  "keywords": [],
-  "type": "commonjs"
-=======
-
-{
-  "name": "suitecrm-playwright-framework",
-  "version": "1.0.0",
-  "description": "Playwright Automation Testing Framework for SuiteCRM",
+  "description": "Playwright + Cucumber BDD automation framework for the SuiteCRM 8 demo application",
   "main": "index.js",
   "scripts": {
-    "test": "npx playwright test"
+    "test": "cucumber-js --config cucumber.js",
+    "test:chrome": "cross-env BROWSER=chromium cucumber-js --config cucumber.js",
+    "test:firefox": "cross-env BROWSER=firefox cucumber-js --config cucumber.js",
+    "test:webkit": "cross-env BROWSER=webkit cucumber-js --config cucumber.js",
+    "test:parallel": "cucumber-js --config cucumber.js --parallel 3",
+    "test:smoke": "cucumber-js --config cucumber.js --tags @smoke",
+    "report": "allure generate allure-results --clean -o allure-report",
+    "test:report": "npm run test && npm run report",
+    "typecheck": "tsc --noEmit"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Samu-git07/SampleProject.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Samu-git07/SampleProject/issues"
-  },
-  "homepage": "https://github.com/Samu-git07/SampleProject#readme",
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "suitecrm",
+    "allure"
+  ],
+  "author": "QA Team",
+  "license": "MIT",
   "devDependencies": {
-    "@cucumber/cucumber": "^13.3.0",
-    "@playwright/test": "^1.66.0",
-    "playwright": "^1.66.0",
-    "winston": "^3.19.0"
-  },
-  "dependencies": {
-    "read-excel-file": "^9.3.29"
-  },"overrides": {
-  "semver": "^7.8.6"
-}
->>>>>>> 419d000d4b51513846eb1f77929b454d13681c84
+    "@cucumber/cucumber": "^10.8.0",
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.14.0",
+    "allure-cucumberjs": "^3.0.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.45.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0",
+    "winston": "^3.13.0"
+  }
 }
